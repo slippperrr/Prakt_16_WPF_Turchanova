@@ -1,0 +1,44 @@
+﻿<Window x:Class="Prakt_16_turchanova.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Prakt_16_turchanova"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel Orientation="Vertical">
+            <Label Content="Информация о студентах" Background="#701642" FontSize="20" HorizontalAlignment="Center" Foreground="White" ></Label>
+            <TextBox x:Name="txtInput" FontSize="24" ToolTip="Введите текст" Margin="0,10,0,0"/>
+            <ComboBox x:Name="cmb_box" HorizontalAlignment="Center" Height="31" Width="242" Margin="275,0">
+                <ComboBoxItem Content="И-21"/>
+                <ComboBoxItem Content="П-12"/>
+                <ComboBoxItem Content="Ь-41"/>
+            </ComboBox>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >
+                <DataGrid x:Name="dgStudents" AutoGenerateColumns="False" Height="300" IsReadOnly="True" Width="400" HorizontalAlignment="Center">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Фамилия студента" Width="300" Binding="{Binding Name}"/>
+                        <DataGridTextColumn Header="Группа" Width="100" Binding="{Binding Group}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+                <StackPanel Orientation="Vertical">
+                    <Button x:Name="butAdd" Content="Добавить в список" FontSize="16" Foreground="White" Click="Add_Click" Margin="316,10,296,0" Width ="160" Background="#c41d6e"/>
+                    <Button x:Name="butCle" Content="Очистить список" FontSize ="16" Foreground="White" Width="150" Click="Delete_lst" Margin="311,10,311,0" Background="#c41d6e"/>
+                    <Button x:Name="butDel" Content="Удалить студента" FontSize ="16" Foreground="White" Width="150" Click="Delete_st" Margin="306,10,326,0" Background="#c41d6e"/>
+                    <Button x:Name="butSN" Content="Сортировка от А-Я" FontSize ="16" Foreground="White" Width="150" Click="Sort_N" Margin="301,10,339,0" Background="#c41d6e"/>
+                    <Button x:Name="butSG" Content="Сортировка группы" FontSize ="16" Foreground="White" Width="150" Click="Sort_G" Margin="296,10,346,0" Background="#c41d6e"/>
+                    <Button x:Name="butFil" Content="Фильтрация" FontSize ="16" Foreground="White" Width="150" Click="Filt" Margin="290,10,359,0" Background="#c41d6e"/>
+                    <ComboBox x:Name="cmbFilt" HorizontalAlignment="Center" Height="30" Width="150" Margin="291,10,371,0" FontSize="20">
+                        <ComboBoxItem Content="И-21"/>
+                        <ComboBoxItem Content="П-12"/>
+                        <ComboBoxItem Content="Ь-41"/>
+                    </ComboBox>
+                    <ListBox x:Name="lst_box" FontSize="20" Height="200" Width="200" Margin="0,10,0,0"/>
+                </StackPanel>
+            </StackPanel>
+
+
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prakt_16_turchanova/1.0.0": {
+        "runtime": {
+          "Prakt_16_turchanova.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prakt_16_turchanova/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
